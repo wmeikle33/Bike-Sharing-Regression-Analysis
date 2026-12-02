@@ -26,7 +26,7 @@ Data Fields
 
 ```text
 
-Click-Through-Rate-Prediction/
+Bike-Sharing-Regression-Analysis/
 ├── README.md
 ├── pyproject.toml
 ├── requirements.txt
