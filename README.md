@@ -23,3 +23,88 @@ Data Fields
 - casual - number of non-registered user rentals initiated
 - registered - number of registered user rentals initiated
 - count - number of total rentals
+
+```text
+
+Click-Through-Rate-Prediction/
+├── README.md
+├── pyproject.toml
+├── requirements.txt
+├── requirements-dev.txt
+├── config.py
+├── .gitignore
+├── .github/
+│   └── workflows/
+│       └── tests.yml
+│
+├── configs/
+│   ├── baseline.yaml
+│   ├── xgboost.yaml
+│   ├── lightgbm.yaml
+│   └── catboost.yaml
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── README.md
+│
+├── src/
+│   └── ctr_prediction/
+│       ├── __init__.py
+│       ├── data.py
+│       ├── model.py
+│       ├── train.py
+│       ├── predict.py
+│       │
+│       ├── features/
+│       │   ├── __init__.py
+│       │   ├── temporal.py
+│       │   ├── categorical.py
+│       │   └── interactions.py
+│       │
+│       ├── models/
+│       │   ├── __init__.py
+│       │   ├── logistic.py
+│       │   ├── xgboost_model.py
+│       │   ├── lightgbm_model.py
+│       │   └── catboost_model.py
+│       │
+│       ├── evaluation/
+│       │   ├── __init__.py
+│       │   ├── metrics.py
+│       │   ├── calibration.py
+│       │   ├── diagnostics.py
+│       │   └── comparison.py
+│       │
+│       └── utils/
+│           ├── __init__.py
+│           ├── logging_utils.py
+│           └── io.py
+│
+├── scripts/
+│   ├── download_data.py
+│   ├── preprocess.py
+│   ├── train.py
+│   ├── predict.py
+│   ├── evaluate.py
+│   └── submission.py
+│
+├── notebooks/
+│   ├── 01_eda.ipynb
+│   ├── 02_feature_engineering.ipynb
+│   └── 03_model_comparison.ipynb
+│
+├── reports/
+│   ├── figures/
+│   ├── experiments/
+│   └── model_comparison.md
+│
+├── tests/
+│   ├── test_data.py
+│   ├── test_features.py
+│   ├── test_models.py
+│   ├── test_evaluation.py
+│   └── test_pipeline.py
+│
+└── models/
+````
